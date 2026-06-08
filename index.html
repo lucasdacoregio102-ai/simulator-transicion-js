@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulador de Transações FinTech</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f4f7f6; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); max-width: 400px; }
+        h3 { margin-top: 0; color: #333; }
+        input, button { width: 100%; padding: 10px; margin: 10px 0; border-radius: 4px; border: 1px solid #ccc; box-sizing: border-box; }
+        button { background: #28a745; color: white; font-weight: bold; cursor: pointer; border: none; }
+        button:hover { background: #218838; }
+        .log { background: #eee; padding: 10px; border-radius: 4px; font-family: monospace; font-size: 13px; min-height: 50px; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h3>Minha Carteira</h3>
+        <p>Saldo Disponível: <strong>R$ <span id="txt-saldo">1000.00</span></strong></p>
+        
+        <label for="qtd-ativo">Quantidade de Ativos (R$ 150,00 cada + 5% taxa):</label>
+        <input type="number" id="qtd-ativo" min="1" value="1">
+        
+        <button id="btn-comprar">Confirmar Transação</button>
+
+        <h4>Histórico/Retorno da Rede:</h4>
+        <div id="painel-log" class="log">Aguardando operação...</div>
+    </div>
+
+    <script src="simulador.js"></script>
+</body>
+</html>
